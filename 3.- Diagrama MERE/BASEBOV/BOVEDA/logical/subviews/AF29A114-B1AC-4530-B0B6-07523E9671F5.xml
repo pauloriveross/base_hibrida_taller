@@ -13,7 +13,7 @@
 <showPageGrid>true</showPageGrid>
 <diagramColor>-1</diagramColor>
 <display>true</display>
-<notation>1</notation>
+<notation>0</notation>
 <showClassificationTypes>true</showClassificationTypes>
 <objectViews>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="67FEBA9D-E90E-43E9-B213-D4EC2C818018" otype="Entity" vid="943BE300-A558-4533-915A-69D2A39D67E6">
